@@ -1,0 +1,117 @@
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  background: #ffffff;
+  color: #af8b8b;
+}
+
+.navbar {
+  padding: 1rem 0;
+  background: linear-gradient(90deg, #9fc0f4, #b691f0, #f6a6c1);
+  box-shadow: 0 2px 6px rgba(233, 141, 141, 0.15);
+}
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+.nav-link {
+  transition: color 0.5s ease;
+}
+.nav-link:hover {
+  color: #f3aee9 !important;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(229, 199, 242, 0.481), rgba(255, 204, 250, 0.678)),
+              url("/img/hero-bg.jpg") center/cover no-repeat;
+}
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #ff74b7, hsl(42, 100%, 69%));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  color: #c56f6f;
+}
+.hero .btn {
+  background: linear-gradient(90deg, #ff4081, #ff6f61);
+  border: none;
+  border-radius: 50px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hero .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+#services {
+  background: linear-gradient(180deg, #f9f9fb, #fde3ef);
+}
+#services h2 {
+  font-weight: 700;
+}
+.card {
+  border: none;
+  border-radius: 1rem;
+  background: linear-gradient(135deg, #ffffff, #f1f8ff);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+#portfolio {
+  background: linear-gradient(180deg, #ffffff, #fce4ec);
+}
+#portfolio h2 {
+  font-weight: 700;
+}
+#portfolio img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 1rem;
+}
+#portfolio img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+/* Contact Form */
+#contact {
+  background: linear-gradient(180deg, #fce4ec, #c3e4ff);
+}
+form .form-control {
+  border-radius: 0.5rem;
+  border: 1px solid #ddd;
+}
+form .btn {
+  border-radius: 0.5rem;
+  background: linear-gradient(90deg, #adcffe, #d5bbff);
+  border: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+form .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(90deg, #adcffe, #d5bbff);
+  font-size: 0.9rem;
+}
+footer a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+footer a:hover {
+  color: #ffe082;
+}
+
+
